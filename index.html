@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VARAKASHI FC | The Green Machine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#" class="brand">
+        <img src="assets/varakashi-badge.svg" alt="Varakashi FC Badge" />
+        <span>VARAKASHI FC</span>
+      </a>
+      <button class="menu-btn" id="menuBtn">Menu</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#fixtures">Fixtures</a>
+        <a href="#shop">Shop</a>
+        <a href="#table">Table</a>
+        <a href="#highlights">Highlights</a>
+        <a href="#news">Updates</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Founded for the future • Built for the city</p>
+        <h1>VARAKASHI FC</h1>
+        <p class="hero-subtitle">
+          A fictional elite football club concept with a premium digital identity, matchday platform, fan shop, media hub, and club operations showcase.
+        </p>
+        <div class="hero-actions">
+          <a href="#shop" class="btn primary">Shop Jerseys</a>
+          <a href="#fixtures" class="btn ghost">View Fixtures</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="assets/varakashi-badge.svg" alt="Varakashi FC monogram badge" />
+        <div>
+          <h3>The Green Machine</h3>
+          <p>Green ambition. Black discipline. One badge.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div><strong>01</strong><span>Current Table Place</span></div>
+      <div><strong>39</strong><span>Goals This Season</span></div>
+      <div><strong>12</strong><span>Unbeaten Home Run</span></div>
+      <div><strong>60K</strong><span>Stadium Capacity</span></div>
+    </section>
+
+    <section class="section identity">
+      <div class="section-heading">
+        <p class="eyebrow">Club identity</p>
+        <h2>Green courage. Black control.</h2>
+      </div>
+      <div class="identity-grid">
+        <div class="identity-card large">
+          <img src="assets/varakashi-badge.svg" alt="Varakashi FC badge" />
+          <h3>VF Monogram Badge</h3>
+          <p>
+            The badge uses an integrated V and F inside a circular crest, giving the club a clean, powerful identity that feels ready for kits, buses, banners, and broadcast graphics.
+          </p>
+        </div>
+        <div class="identity-card">
+          <h3>Club Mission</h3>
+          <p>
+            Varakashi FC exists as a modern football brand concept: competitive on the pitch, sharp online, and built to show owners how a club can look professional before the first whistle.
+          </p>
+        </div>
+        <div class="identity-card">
+          <h3>Brand Feel</h3>
+          <p>
+            Fast, premium, bold, and commercial. The site is designed to sell the club, not simply display information like a tired notice board from 2009.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="fixtures" class="section fixtures">
+      <div class="section-heading row">
+        <div>
+          <p class="eyebrow">Match centre</p>
+          <h2>Upcoming fixtures</h2>
+        </div>
+        <a class="small-link" href="#table">View League Table</a>
+      </div>
+      <div class="fixture-list">
+        <article class="fixture-card featured">
+          <div class="date">
+            <strong>04</strong>
+            <span>May</span>
+          </div>
+          <div class="teams">
+            <span>VARAKASHI FC</span>
+            <b>VS</b>
+            <span>Capital Rangers</span>
+          </div>
+          <div class="meta">Varakashi Arena • 19:00 CAT</div>
+        </article>
+        <article class="fixture-card">
+          <div class="date"><strong>11</strong><span>May</span></div>
+          <div class="teams"><span>Highfield United</span><b>VS</b><span>VARAKASHI FC</span></div>
+          <div class="meta">Away • 15:00 CAT</div>
+        </article>
+        <article class="fixture-card">
+          <div class="date"><strong>18</strong><span>May</span></div>
+          <div class="teams"><span>VARAKASHI FC</span><b>VS</b><span>Royal Eagles</span></div>
+          <div class="meta">Varakashi Arena • 17:30 CAT</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section media-duo">
+      <div class="stadium visual-card">
+        <div class="visual-overlay">
+          <p class="eyebrow">Home ground</p>
+          <h2>Varakashi Arena</h2>
+          <p>A modern stadium experience for fans, sponsors, scouts, and matchday media.</p>
+        </div>
+      </div>
+      <div class="bus visual-card">
+        <div class="visual-overlay">
+          <p class="eyebrow">Club transport</p>
+          <h2>Team Bus</h2>
+          <p>Premium travel presentation that gives the club a professional public image everywhere it arrives.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="shop" class="section shop">
+      <div class="section-heading row">
+        <div>
+          <p class="eyebrow">Official store</p>
+          <h2>Jersey shop</h2>
+        </div>
+        <button class="cart-btn" id="cartBtn">Cart: <span id="cartCount">0</span></button>
+      </div>
+      <div class="product-grid">
+        <article class="product">
+          <div class="jersey home"><span>VF</span></div>
+          <h3>Home Jersey 26</h3>
+          <p>Green body, black shoulders, gold crest finish.</p>
+          <div class="price-row"><strong>$45</strong><button data-product="Home Jersey 26">Add</button></div>
+        </article>
+        <article class="product">
+          <div class="jersey away"><span>VF</span></div>
+          <h3>Away Jersey 26</h3>
+          <p>Blackout design with electric green details.</p>
+          <div class="price-row"><strong>$45</strong><button data-product="Away Jersey 26">Add</button></div>
+        </article>
+        <article class="product">
+          <div class="jersey third"><span>VF</span></div>
+          <h3>Third Jersey 26</h3>
+          <p>White performance kit with dark trim.</p>
+          <div class="price-row"><strong>$50</strong><button data-product="Third Jersey 26">Add</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="table" class="section table-section">
+      <div class="section-heading">
+        <p class="eyebrow">League position</p>
+        <h2>Current standings</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>#</th><th>Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GD</th><th>PTS</th></tr>
+          </thead>
+          <tbody>
+            <tr class="highlight"><td>1</td><td>VARAKASHI FC</td><td>18</td><td>13</td><td>3</td><td>2</td><td>+24</td><td>42</td></tr>
+            <tr><td>2</td><td>Capital Rangers</td><td>18</td><td>12</td><td>4</td><td>2</td><td>+19</td><td>40</td></tr>
+            <tr><td>3</td><td>Royal Eagles</td><td>18</td><td>10</td><td>5</td><td>3</td><td>+13</td><td>35</td></tr>
+            <tr><td>4</td><td>Highfield United</td><td>18</td><td>9</td><td>4</td><td>5</td><td>+7</td><td>31</td></tr>
+            <tr><td>5</td><td>Metro Lions</td><td>18</td><td>8</td><td>5</td><td>5</td><td>+5</td><td>29</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="highlights" class="section highlights">
+      <div class="section-heading row">
+        <div>
+          <p class="eyebrow">VF TV</p>
+          <h2>Highlight videos</h2>
+        </div>
+      </div>
+      <div class="video-grid">
+        <article class="video-card">
+          <div class="play">▶</div>
+          <h3>Varakashi FC 3-1 Capital Rangers</h3>
+          <p>Pressing, fast transitions, and a captain’s finish from outside the box.</p>
+        </article>
+        <article class="video-card">
+          <div class="play">▶</div>
+          <h3>Training Ground: Matchday Prep</h3>
+          <p>Inside the final tactical session before a top-of-the-table clash.</p>
+        </article>
+        <article class="video-card">
+          <div class="play">▶</div>
+          <h3>Academy Stars: Next Generation</h3>
+          <p>A look at the young players pushing into the senior squad.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="news" class="section news">
+      <div class="section-heading">
+        <p class="eyebrow">Club updates</p>
+        <h2>Latest from Varakashi</h2>
+      </div>
+      <div class="news-grid">
+        <article>
+          <span>First Team</span>
+          <h3>Coach demands focus before title run-in</h3>
+          <p>The squad enters the final phase of the season with discipline, intensity, and a clear demand: protect the badge every minute.</p>
+        </article>
+        <article>
+          <span>Commercial</span>
+          <h3>New official jersey range unveiled</h3>
+          <p>The 26 collection brings a sharper green and black identity across home, away, and third kits.</p>
+        </article>
+        <article>
+          <span>Community</span>
+          <h3>Club launches youth scouting day</h3>
+          <p>Varakashi FC opens its academy pathway to young players ready to compete for a place in the system.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section owner-pitch">
+      <div>
+        <p class="eyebrow">Built for owners</p>
+        <h2>A football club website should sell belief.</h2>
+      </div>
+      <p>
+        This demo shows how a club can present its identity, fixtures, table position, merchandise, updates, media, and sponsor-ready image in one professional platform.
+      </p>
+      <a class="btn primary" href="#">Present Club Concept</a>
+    </section>
+  </main>
+
+  <footer>
+    <img src="assets/varakashi-badge.svg" alt="Varakashi FC Badge" />
+    <p>© 2026 VARAKASHI FC. Fictional club demo concept.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

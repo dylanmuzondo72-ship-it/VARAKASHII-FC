@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06140a"/><stop offset="1" stop-color="#000"/></linearGradient>
+    <linearGradient id="bus" x1="0" x2="1"><stop offset="0" stop-color="#111"/><stop offset=".55" stop-color="#0c0c0c"/><stop offset="1" stop-color="#138837"/></linearGradient>
+  </defs>
+  <rect width="900" height="650" fill="url(#bg)"/>
+  <path d="M100 370 C120 250 210 190 355 190 H650 C735 190 800 255 815 345 L835 455 H95 Z" fill="url(#bus)" stroke="#57ff79" stroke-width="8"/>
+  <path d="M210 230 H630 C690 230 740 270 758 330 H170 C175 285 190 252 210 230 Z" fill="#cffff2" opacity=".85"/>
+  <path d="M180 350 H780" stroke="#57ff79" stroke-width="10"/>
+  <circle cx="250" cy="460" r="62" fill="#020402" stroke="#dfffe4" stroke-width="10"/>
+  <circle cx="250" cy="460" r="25" fill="#57ff79"/>
+  <circle cx="680" cy="460" r="62" fill="#020402" stroke="#dfffe4" stroke-width="10"/>
+  <circle cx="680" cy="460" r="25" fill="#57ff79"/>
+  <text x="455" y="405" text-anchor="middle" font-family="Arial Black" font-size="64" fill="#fff">VARAKASHI FC</text>
+  <text x="455" y="150" text-anchor="middle" font-family="Arial Black" font-size="46" fill="#57ff79">TEAM BUS</text>
+</svg>
